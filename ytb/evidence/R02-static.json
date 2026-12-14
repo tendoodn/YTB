@@ -1,0 +1,147 @@
+{
+  "round": "R02",
+  "baseline": "ec56b731f1d10e1f989eb772f6da25ccf18d88be",
+  "scope": "static candidate, not build",
+  "assertions": [
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-mdpi/ic_app.png",
+      "w": 80,
+      "h": 80,
+      "bytes": 1788,
+      "pixels": [
+        3048,
+        2982,
+        370,
+        0
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-mdpi/app_banner.png",
+      "w": 160,
+      "h": 90,
+      "bytes": 3798,
+      "pixels": [
+        0,
+        2020,
+        796,
+        11584
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-hdpi/ic_app.png",
+      "w": 120,
+      "h": 120,
+      "bytes": 3828,
+      "pixels": [
+        7060,
+        6512,
+        828,
+        0
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-hdpi/app_banner.png",
+      "w": 240,
+      "h": 135,
+      "bytes": 8343,
+      "pixels": [
+        0,
+        4565,
+        1783,
+        26052
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-xhdpi/ic_app.png",
+      "w": 160,
+      "h": 160,
+      "bytes": 6668,
+      "pixels": [
+        12448,
+        11682,
+        1470,
+        0
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-xhdpi/app_banner.png",
+      "w": 320,
+      "h": 180,
+      "bytes": 14688,
+      "pixels": [
+        0,
+        8150,
+        3221,
+        46229
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-xxhdpi/ic_app.png",
+      "w": 240,
+      "h": 240,
+      "bytes": 14748,
+      "pixels": [
+        27824,
+        26474,
+        3302,
+        0
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-xxhdpi/app_banner.png",
+      "w": 480,
+      "h": 270,
+      "bytes": 32778,
+      "pixels": [
+        0,
+        18086,
+        7246,
+        104268
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-xxxhdpi/ic_app.png",
+      "w": 320,
+      "h": 320,
+      "bytes": 26028,
+      "pixels": [
+        49828,
+        46700,
+        5872,
+        0
+      ]
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-xxxhdpi/app_banner.png",
+      "w": 640,
+      "h": 360,
+      "bytes": 58068,
+      "pixels": [
+        0,
+        32328,
+        13009,
+        185063
+      ]
+    },
+    {
+      "path": "cobalt/android/BUILD.gn",
+      "check": "exact scoped replacement; inverse equals original",
+      "source_sha": "e924ec173f1cd8a9d0c3869c288224a02a320dc0"
+    },
+    {
+      "path": "cobalt/shell/android/shell_apk/AndroidManifest.xml.jinja2",
+      "check": "exact scoped replacement; inverse equals original",
+      "source_sha": "a3191cc548549a3c8a618b5fdf2b146da7bf8e72"
+    },
+    {
+      "path": "cobalt/android/apk/app/src/main/java/dev/cobalt/dial/DIALServer.java",
+      "check": "exact scoped replacement; inverse equals original",
+      "source_sha": "2f344214b7db9929b7a1830ab8167a0a8d808033"
+    }
+  ],
+  "manifest_invariants": 7,
+  "gn_invariants": 2,
+  "repo_wide_search": "GitHub code search returned incomplete_results=true and 0 matches even for known literals; not exhaustive",
+  "preflight": "local GitHub DNS unavailable; ninja available, gn missing; SDK/NDK/depot_tools/dependency sync not validated",
+  "runtime": "NOT RUN"
+}
