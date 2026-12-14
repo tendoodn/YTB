@@ -1,0 +1,101 @@
+{
+  "round": "R02A",
+  "parent": "833167ec9567b2e895ceaddc2e2573afec1c557a",
+  "source": {
+    "repo": "pravinkumarravi/cobalt-youtube",
+    "commit": "a37a56a7526a9e016f82a9a86877bf99fdd46d63",
+    "manifest_package": "com.amazon.firetv.youtube",
+    "banner": "forensics/apktool_decoded/res/drawable-xhdpi/app_banner.png",
+    "banner_blob": "369582ff6f0b07365111a0ce311aa7fdf01f0e49",
+    "icon": "forensics/apktool_decoded/res/mipmap-xxxhdpi/ic_app.png",
+    "icon_blob": "a489e0a82052fbbc26ce77139d2952f41924cde5",
+    "limitation": "Third-party extracted APK resources, visually matched owner approval; not independently signature-verified or proven byte-identical to Google TV package."
+  },
+  "method": "xhdpi banner byte-identical to donor. Other sizes bilinear resampled to existing density dimensions, nearest source palette, PNG fixed-Huffman lossless compression; PNG chunks CRC, zlib Adler, pixel decode and dimensions validated; xhdpi icon/banner visually inspected.",
+  "files": [
+    {
+      "path": "cobalt/shell/android/java/res/drawable-mdpi/app_banner.png",
+      "sha": "e5a9d57e33cb99082d54e59b729f6c8360ac7b7f",
+      "width": 160,
+      "height": 90,
+      "bytes": 1197,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-mdpi/ic_app.png",
+      "sha": "8dc1194a66bbe220b5e6e8e2deb5d80c32bedaea",
+      "width": 80,
+      "height": 80,
+      "bytes": 597,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-hdpi/app_banner.png",
+      "sha": "d9a21607eedd5a2f21c1ddfa88fccc0195cbb00e",
+      "width": 240,
+      "height": 135,
+      "bytes": 1921,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-hdpi/ic_app.png",
+      "sha": "3a8c751b95f93005214759e98b2de13b0277bf9f",
+      "width": 120,
+      "height": 120,
+      "bytes": 916,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-xhdpi/app_banner.png",
+      "sha": "369582ff6f0b07365111a0ce311aa7fdf01f0e49",
+      "width": 320,
+      "height": 180,
+      "bytes": 1374,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-xhdpi/ic_app.png",
+      "sha": "60d114f3aeb3c0538dcbc73f1d03db1f693afbab",
+      "width": 160,
+      "height": 160,
+      "bytes": 1148,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-xxhdpi/app_banner.png",
+      "sha": "72c07467347dd2a91969969e091a8b4b9791bae4",
+      "width": 480,
+      "height": 270,
+      "bytes": 4862,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-xxhdpi/ic_app.png",
+      "sha": "2a44cb21da1f13adf6da44805091a3faa1f5551e",
+      "width": 240,
+      "height": 240,
+      "bytes": 2122,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/drawable-xxxhdpi/app_banner.png",
+      "sha": "4804e5311dcfeb43bac48ed15d0acee94b5a8556",
+      "width": 640,
+      "height": 360,
+      "bytes": 7583,
+      "static": "PASS"
+    },
+    {
+      "path": "cobalt/shell/android/java/res/mipmap-xxxhdpi/ic_app.png",
+      "sha": "6d4c50d5776290553e232c94ce7a11dacc519350",
+      "width": 320,
+      "height": 320,
+      "bytes": 3436,
+      "static": "PASS"
+    }
+  ],
+  "total_bytes": 25156,
+  "previous_bytes": 170735,
+  "runtime": "NOT RUN",
+  "build": "HOLD"
+}
